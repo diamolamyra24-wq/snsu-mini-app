@@ -1,0 +1,39 @@
+<ion-content class="login-background">
+  <div class="centered-container">
+    <!-- SNSU Logo -->
+    <div class="logo-container ion-text-center">
+      <img src="/assets/image/snsu-logo.png" alt="SNSU Logo" class="snsu-logo" />
+    </div>
+
+    <!-- Logout Text -->
+    <h2 class="ion-text-center welcome-text">You are about to Logout</h2>
+
+    <!-- Logout Card -->
+    <div class="login-card ion-text-center">
+      <p class="ion-margin-bottom">
+        Are you sure you want to log out of your SNSU account?
+      </p>
+
+      <!-- Logout Button -->
+      <ion-button
+        expand="block"
+        color="danger"
+        (click)="logout()"
+        class="login-button"
+      >
+        LOGOUT
+      </ion-button>
+
+      <!-- Cancel Button -->
+      <ion-button
+        expand="block"
+        color="medium"
+        routerLink="/home"
+        fill="outline"
+        class="login-button"
+      >
+        CANCEL
+      </ion-button>
+    </div>
+  </div>
+</ion-content>

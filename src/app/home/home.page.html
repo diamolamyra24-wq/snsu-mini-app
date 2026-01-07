@@ -1,0 +1,97 @@
+<ion-header>
+  <ion-toolbar color="success">
+    <!-- Menu Button (Left Side) -->
+    <ion-buttons slot="start">
+      <ion-menu-button class="white-menu-button"></ion-menu-button>
+    </ion-buttons>
+
+    <!-- Page Title -->
+    <ion-title class="ion-text-center">Home | SNSU</ion-title>
+
+    <!-- Back Button (Optional) -->
+    <ion-buttons slot="end">
+      <ion-back-button defaultHref="/home" class="white-back-button" slot="end"></ion-back-button>
+    </ion-buttons>
+
+    <!-- 🔹 Added Logout Button -->
+    <ion-buttons slot="end">
+      <ion-button fill="clear" (click)="logout()" color="light">
+        Logout
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+
+  <!-- Header Image -->
+  <ion-img src="assets/image/header.jpg" alt="MyApp Header"></ion-img>
+</ion-header>
+
+<ion-content>
+  <!-- Main Menu -->
+  <ion-card>
+    <ion-grid>
+      <!-- Row 1 -->
+      <ion-row class="ion-text-center ion-justify-content-center ion-padding">
+        <ion-col size="4" routerLink="/the-school">
+          <ion-icon name="school" color="success" size="large"></ion-icon>
+          <p>The School</p>
+        </ion-col>
+        <ion-col size="4" routerLink="/administration">
+          <ion-icon name="people" color="success" size="large"></ion-icon>
+          <p>Administration</p>
+        </ion-col>
+        <ion-col size="4" routerLink="/academics">
+          <ion-icon name="book" color="success" size="large"></ion-icon>
+          <p>Academics</p>
+        </ion-col>
+      </ion-row>
+
+      <!-- Row 2 -->
+      <ion-row class="ion-text-center ion-justify-content-center ion-padding">
+        <ion-col size="4" routerLink="/faculty">
+          <ion-icon name="people-circle" color="success" size="large"></ion-icon>
+          <p>Faculty</p>
+        </ion-col>
+        <ion-col size="4" routerLink="/students">
+          <ion-icon name="person" color="success" size="large"></ion-icon>
+          <p>Students</p>
+        </ion-col>
+        <ion-col size="4" routerLink="/rie">
+          <ion-icon name="flask" color="success" size="large"></ion-icon>
+          <p>RIE</p>
+        </ion-col>
+      </ion-row>
+
+      <!-- Row 3 -->
+      <ion-row class="ion-text-center ion-justify-content-center ion-padding">
+        <ion-col size="4" routerLink="/library">
+          <ion-icon name="library" color="success" size="large"></ion-icon>
+          <p>Library</p>
+        </ion-col>
+        <ion-col size="4" routerLink="/alumni">
+          <ion-icon name="ribbon" color="success" size="large"></ion-icon>
+          <p>Alumni</p>
+        </ion-col>
+        <ion-col size="4" routerLink="/campuses">
+          <ion-icon name="business" color="success" size="large"></ion-icon>
+          <p>Campuses</p>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </ion-card>
+
+  <!-- News Section -->
+  <ion-card>
+    <ion-img alt="MyApp" src="assets/image/ssct.jpg"></ion-img>
+    <ion-card-header>
+      <ion-card-title>
+        SURIGAO STATE COLLEGE OF TECHNOLOGY OFFICIALLY BECOMES A UNIVERSITY
+      </ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      The much-awaited conversion of SSCT into Surigao del Norte State University (SNSU)
+      was granted on June 23, 2022 during the Board of Trustees Meeting in Cagayan de Oro City.
+      CHED Commissioner Jo Mark M. Libre said the universityhood was duly approved by the Commission En Banc.
+    </ion-card-content>
+    <ion-button color="success" routerLink="/faculty" expand="block">Learn more</ion-button>
+  </ion-card>
+</ion-content>
